@@ -21,6 +21,23 @@ Start here:
 - [Parking Lot source](ParkingLot/main.cpp)
 - [Parking Lot class diagram](ParkingLot/LLD%20Diagram.png)
 
+### 2. Splitwise
+
+This design models a group expense-sharing system. It includes:
+
+- Users, groups, and group expenses
+- Expense splits assigned to users
+- Equal, exact-amount, and percentage split types
+- Strategy classes for validating and calculating splits
+
+Start here:
+
+- [Splitwise user model](SplitWIse/models/User.h)
+- [Splitwise group model](SplitWIse/models/Group.h)
+- [Splitwise expense model](SplitWIse/models/Expense.h)
+- [Splitwise split strategies](SplitWIse/Strategys/ISplitStrategy.h)
+- [Splitwise class diagram](SplitWIse/splitwiseLLD.png)
+
 ## Build and Run
 
 From the `ParkingLot` directory:
