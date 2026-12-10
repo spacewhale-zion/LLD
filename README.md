@@ -38,6 +38,23 @@ Start here:
 - [Splitwise split strategies](SplitWIse/Strategys/ISplitStrategy.h)
 - [Splitwise class diagram](SplitWIse/splitwiseLLD.png)
 
+### 3. URL Shortener
+
+This design shortens and resolves URLs. It demonstrates:
+
+- Base62 short-key generation through a pluggable strategy
+- Custom aliases and duplicate URL lookup
+- Optional link expiration using a TTL
+- URL resolution with click-count tracking
+
+Start here:
+
+- [URL Shortener entry point](URL_Shortener/main.cpp)
+- [URL Shortener service](URL_Shortener/service/URLSERVICE.cpp)
+- [URL mapping model](URL_Shortener/models/URL_Mapper.cpp)
+- [Key-generation strategy](URL_Shortener/strategy/IKeyGenerationStrategy.cpp)
+- [URL Shortener class diagram](URL_Shortener/URLSHORTENER.png)
+
 ## Build and Run
 
 From the `ParkingLot` directory:
