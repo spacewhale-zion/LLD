@@ -1,0 +1,12 @@
+# Compiled programs and build output
+*.exe
+*.out
+*.o
+*.obj
+build/
+
+# Competitive programming helper files
+.cph/
+
+# Windows Explorer metadata
+desktop.ini
