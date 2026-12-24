@@ -55,13 +55,24 @@ Start here:
 - [Key-generation strategy](URL_Shortener/strategy/IKeyGenerationStrategy.cpp)
 - [URL Shortener class diagram](URL_Shortener/URLSHORTENER.png)
 
+### 4. BookMyShow
+
+This design models movie ticket bookings. It demonstrates:
+
+- Shows, screens, seat types, users, and bookings
+- Seat-type pricing and discount strategies
+- Temporary seat locks with expiry
+- Payment strategy with UPI provider examples
+- Per-show synchronization for overlapping booking attempts
+
+Start here:
+
+- [BookMyShow README](BookMyShow/README.md)
+- [BookMyShow entry point](BookMyShow/main.cpp)
+- [Booking service](BookMyShow/services/BookMyShowService.h)
+- [Show seat state](BookMyShow/models/ShowSeat.h)
+- [Payment strategies](BookMyShow/strategies/IPaymentStrategy.h)
+
 ## Build and Run
 
-From the `ParkingLot` directory:
-
-```powershell
-g++ -std=c++17 -Wall -Wextra main.cpp -o parking_lot.exe
-.\parking_lot.exe
-```
-
-Each design may have its own README with detailed architecture, design decisions, and execution instructions.
+Each design has its own build instructions in its directory README. For BookMyShow, see [BookMyShow build and run](BookMyShow/README.md#build-and-run).
