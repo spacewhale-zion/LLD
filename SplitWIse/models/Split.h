@@ -1,9 +1,8 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-#include "Split.h"
 #include "User.h"
-#include "../enums\SplitType.h"
+#include "../enums/SplitType.h"
 
 class Split{
     private:

@@ -6,6 +6,7 @@ using namespace std;
 #include "../enums\SplitType.h"
 
 class ISplitStrategy{
+    public:
     virtual bool validateAndCompute(double totalAmount, vector<shared_ptr<Split>> splits) = 0;
 };
 
